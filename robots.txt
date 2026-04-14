@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://linyit.net/sitemap.xml
+
+# Crawl delay (isteğe bağlı - aşırı tarama önlemi)
+Crawl-delay: 1
